@@ -1,0 +1,18 @@
+Command Prompt Commands
+
+dir : list of folder
+mkdir : to create new folder
+cd : Changer folder   ex: cd Project so u will go inside Project folder
+type nul > file_name.txt : to create new file inside the folder
+
+Git Commands:
+
+git init : initialize a git repository in current directory
+dir /a : to see hidden files like to check is git repo initialized
+dir .git : to check what's inside git folder
+type nul > file_name.txt : to create new file inside the folder
+git status : Shows the state of the working directory, indicating new, modified, or untracked files
+git add. : to add all changed file of the folder to git repo
+git add file_name.txt : to add particular file to git repo
+git commit -m "message" : Records the staged changes as a new commit with a descriptive message.
+
